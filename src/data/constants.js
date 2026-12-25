@@ -222,8 +222,8 @@ export const experiencesMn = [
     img: "/img/company-tavanbogd-nura.svg",
     role: "Full-stack хөгжүүлэгч",
     company: "Tavan Bogd NURA",
-    date: "2026 оны 5 сарын 1 - Одоо",
-    desc: "Tavan Bogd NURA-д одоогоор full-stack хөгжүүлэгчээр ажиллаж, GitLab дээрх төслүүдийн хөгжүүлэлт, branch/merge request workflow, bug fix болон feature implementation дээр ажиллаж байна.",
+    date: "2026 оны 5 сар - 2026 оны 10 сар",
+    desc: "Tavan Bogd NURA-д full-stack хөгжүүлэгчээр ажиллаж, GitLab дээрх төслүүдийн хөгжүүлэлт, branch/merge request workflow, bug fix болон feature implementation дээр ажилласан.",
     skills: [
       "React JS",
       "TypeScript",
@@ -857,8 +857,8 @@ export const experiences = [
     img: "/img/company-tavanbogd-nura.svg",
     role: "Full-stack developer",
     company: "Tavan Bogd NURA",
-    date: "May 1, 2026 - Present",
-    desc: "Currently working as a full-stack developer at Tavan Bogd NURA, contributing to GitLab-based projects through branch and merge request workflows, bug fixes, and feature implementation.",
+    date: "May 2026 - Oct 2026",
+    desc: "Worked as a full-stack developer at Tavan Bogd NURA, contributing to GitLab-based projects through branch and merge request workflows, bug fixes, and feature implementation.",
     skills: [
       "React JS",
       "TypeScript",
