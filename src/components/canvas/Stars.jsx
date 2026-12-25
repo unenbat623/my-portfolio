@@ -6,7 +6,7 @@ import { random } from "maath";
 const Stars = (props) => {
   const ref = useRef();
   const [sphere] = useState(() =>
-    random.inSphere(new Float32Array(1000), { radius: 1.2 })
+    random.inSphere(new Float32Array(999), { radius: 1.2 })
   );
 
   useFrame((state, delta) => {

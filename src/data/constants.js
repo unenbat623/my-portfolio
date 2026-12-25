@@ -242,7 +242,7 @@ export const experiencesMn = [
 export const educationMn = [
   {
     id: 0,
-    img: "https://tse3.mm.bing.net/th?id=OIP.54Qil8lVkZ33ttRVl_i7XwAAAA&pid=Api&P=0&h=220",
+    img: "/school.svg",
     school: "Нийслэлийн ерөнхий боловсролын 1-р сургууль",
     date: "2011 оны 10 сар - 2023 оны 9 сар",
     grade: "93.2 ",
@@ -611,17 +611,17 @@ export const skills = [
       {
         name: "CSS",
         image:
-          "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CSS3_logo_and_wordmark.svg/1452px-CSS3_logo_and_wordmark.svg.png",
+          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg",
       },
       {
         name: "JavaScript",
         image:
-          "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/JavaScript-logo.png/800px-JavaScript-logo.png",
+          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
       },
       {
         name: "TypeScript",
         image:
-          "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Typescript_logo_2020.svg/1200px-Typescript_logo_2020.svg.png",
+          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
       },
       {
         name: "Python",
@@ -659,7 +659,7 @@ export const skills = [
       },
       {
         name: "Express Js",
-        image: "https://cdn.worldvectorlogo.com/logos/expressjs.svg"
+        image: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg"
       },
       {
         name: "Graph Ql",
@@ -723,7 +723,7 @@ export const skills = [
       },
       {
         name: "GitLab",
-        image: "https://about.gitlab.com/images/press/logo/png/gitlab-icon-rgb.png",
+        image: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg",
       },
       {
         name: "Jira",
@@ -748,7 +748,7 @@ export const skills = [
       {
         name: "VS Code",
         image:
-          "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/512px-Visual_Studio_Code_1.35_icon.svg.png?20210804221519",
+          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg",
       },
       {
         name: "VS Code Extensions",
@@ -782,7 +782,7 @@ export const skills = [
       {
         name: "Figma",
         image:
-          "https://s3-alpha.figma.com/hub/file/1481185752/fa4cd070-6a79-4e1b-b079-8b9b76408595-cover.png",
+          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg",
       },
       {
         name: "Antigravity",
@@ -877,7 +877,7 @@ export const experiences = [
 export const education = [
   {
     id: 0,
-    img: "https://tse3.mm.bing.net/th?id=OIP.54Qil8lVkZ33ttRVl_i7XwAAAA&pid=Api&P=0&h=220",
+    img: "/school.svg",
     school: "The 1st school of general education of the capital",
     date: "Oct 2011 - Sep 2023",
     grade: "93.2 ",
