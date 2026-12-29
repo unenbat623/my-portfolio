@@ -80,8 +80,7 @@ const Navbar = () => {
             href="#About"
             className="no-underline flex items-center gap-2 group"
           >
-            {/* Accent dot */}
-            <span className="w-2 h-2 rounded-full bg-gradient-to-br from-violet-400 to-blue-400 group-hover:scale-125 transition-transform duration-200" />
+            <img src="/icon.svg" alt="" className="w-9 h-9 group-hover:scale-105 transition-transform duration-200" />
             <span
               className="font-semibold text-[1.05rem] tracking-tight text-text_primary group-hover:text-white transition-colors duration-200"
               style={{ fontFamily: "'Sora', 'Inter', sans-serif" }}
